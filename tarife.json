@@ -1,0 +1,207 @@
+{
+ "tarife": [
+  {
+   "id": "ewe-go",
+   "name": "EWE Go App",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "ewe-go",
+     "preise": {
+      "ac": 0.52,
+      "dc": 0.52,
+      "hpc": 0.52
+     },
+     "vertrauen": "hoch"
+    },
+    {
+     "netz": "roaming",
+     "preise": {
+      "ac": 0.62,
+      "dc": 0.62,
+      "hpc": 0.62
+     },
+     "vertrauen": "mittel"
+    }
+   ],
+   "blockiergebuehr": {
+    "ab_minute": 240,
+    "pro_minute": 0.1,
+    "max": 24
+   },
+   "quellen": [
+    "https://ladechef.de/tarife/ewe-go/",
+    "https://chargesurfer.de/tarife/ewe-go",
+    "https://www.elektroautofahrer.net/oeffentliche-ladetarife-november-2026-vergleich/"
+   ]
+  },
+  {
+   "id": "mer",
+   "name": "Mer Connect App",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "mer",
+     "preise": {
+      "ac": 0.49,
+      "dc": 0.57,
+      "hpc": 0.69
+     },
+     "vertrauen": "hoch"
+    },
+    {
+     "netz": "roaming",
+     "preise": null,
+     "vertrauen": "niedrig"
+    }
+   ],
+   "blockiergebuehr": null,
+   "quellen": [
+    "https://de.mer.eco/ladeinfrastruktur-fuer-elektrofahrzeuge/wie-funktioniert-es/",
+    "https://de.mer.eco/news/glossar/ladestation/e-auto-laden-kosten/"
+   ]
+  },
+  {
+   "id": "enbw-s",
+   "name": "EnBW mobility+ Ladetarif S",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "enbw",
+     "preise": {
+      "ac": 0.56,
+      "dc": 0.56,
+      "hpc": 0.56
+     },
+     "vertrauen": "mittel"
+    },
+    {
+     "netz": "roaming",
+     "preise": {
+      "ac": 0.89,
+      "dc": 0.89,
+      "hpc": 0.89
+     },
+     "vertrauen": "niedrig"
+    }
+   ],
+   "blockiergebuehr": {
+    "ab_minute": 240,
+    "pro_minute": 0.1,
+    "max": 12
+   },
+   "quellen": [
+    "https://chargesurfer.de/tarife/enbw-mobility-ladetarif-s",
+    "https://ladechef.de/tarife/enbw/"
+   ]
+  },
+  {
+   "id": "aral-pulse",
+   "name": "Aral pulse App (Klassik, registriert)",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "aral-pulse",
+     "preise": {
+      "ac": 0.47,
+      "dc": 0.52,
+      "hpc": 0.62
+     },
+     "vertrauen": "hoch"
+    }
+   ],
+   "blockiergebuehr": "unbekannt",
+   "quellen": [
+    "https://www.electrive.net/2026/07/01/aral-pulse-senkt-ladepreise-im-klassik-tarif-um-sieben-cent/",
+    "https://ecomento.de/2026/07/01/aral-pulse-senkt-ladepreise-im-klassik-tarif/"
+   ]
+  },
+  {
+   "id": "lidl-plus",
+   "name": "Lidl Plus App (Lidl Pay)",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "lidl",
+     "preise": {
+      "ac": 0.29,
+      "dc": 0.44,
+      "hpc": 0.44
+     },
+     "vertrauen": "mittel"
+    }
+   ],
+   "blockiergebuehr": "unbekannt",
+   "hinweis": "nur_oeffnungszeiten",
+   "quellen": [
+    "https://www.mobiflip.de/lidl-ueberrascht-e-auto-fahrer-mit-27-cent-aktion-an-schnellladern/",
+    "https://techkrams.de/lidl-macht-e-auto-laden-im-juni-deutlich-guenstiger/"
+   ]
+  },
+  {
+   "id": "elli-free",
+   "name": "Volkswagen Charging / Elli (kostenloser Tarif, „Drive Free“)",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "roaming",
+     "preise": {
+      "ac": 0.6,
+      "dc": 0.81,
+      "hpc": 0.81
+     },
+     "vertrauen": "niedrig"
+    }
+   ],
+   "blockiergebuehr": "unbekannt",
+   "quellen": [
+    "https://www.elli.eco/en/tariffs",
+    "https://www.elli.eco/en/mobility/public-charging"
+   ]
+  }
+ ],
+ "betreiber_mapping": {
+  "ewe-go": [
+   "EWE Go"
+  ],
+  "mer": [
+   "Mer Germany"
+  ],
+  "enbw": [
+   "EnBW mobility+"
+  ],
+  "aral-pulse": [
+   "Aral Pulse"
+  ],
+  "lidl": [
+   "Lidl Dienstleistung"
+  ]
+ },
+ "kein_roaming": [
+  "Tesla"
+ ],
+ "abo_kandidaten": [
+  {
+   "id": "aral-pulse-extra",
+   "grundgebuehr_monat": 2.99,
+   "netz": "aral-pulse",
+   "preise": {
+    "ac": 0.41,
+    "dc": 0.46,
+    "hpc": 0.54
+   }
+  },
+  {
+   "id": "enbw-l",
+   "grundgebuehr_monat": 11.99,
+   "netz": "enbw",
+   "preise": {
+    "ac": 0.39,
+    "dc": 0.39,
+    "hpc": 0.39
+   },
+   "vertrauen": "mittel"
+  }
+ ],
+ "stand": "2026-11-26"
+}
