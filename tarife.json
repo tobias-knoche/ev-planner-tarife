@@ -140,7 +140,7 @@
   },
   {
    "id": "elli-free",
-   "name": "Volkswagen Charging / Elli (kostenloser Tarif, „Drive Free“)",
+   "name": "Volkswagen We Charge Basic (Elli)",
    "grundgebuehr_monat": 0,
    "netze": [
     {
@@ -155,8 +155,7 @@
    ],
    "blockiergebuehr": "unbekannt",
    "quellen": [
-    "https://www.elli.eco/en/tariffs",
-    "https://www.elli.eco/en/mobility/public-charging"
+    "https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/"
    ]
   }
  ],
@@ -175,6 +174,9 @@
   ],
   "lidl": [
    "Lidl Dienstleistung"
+  ],
+  "ionity": [
+   "IONITY"
   ]
  },
  "kein_roaming": [
@@ -215,6 +217,34 @@
     "hpc": 0.39
    },
    "vertrauen": "mittel"
+  },
+  {
+   "id": "wecharge-go",
+   "grundgebuehr_monat": 5.99,
+   "netz": "ionity",
+   "preise": {
+    "ac": 0.53,
+    "dc": 0.53,
+    "hpc": 0.53
+   },
+   "vertrauen": "mittel",
+   "quellen": [
+    "https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/"
+   ]
+  },
+  {
+   "id": "wecharge-plus",
+   "grundgebuehr_monat": 11.99,
+   "netz": "ionity",
+   "preise": {
+    "ac": 0.42,
+    "dc": 0.42,
+    "hpc": 0.42
+   },
+   "vertrauen": "mittel",
+   "quellen": [
+    "https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/"
+   ]
   }
  ],
  "stand": "2026-11-27"

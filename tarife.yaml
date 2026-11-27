@@ -90,16 +90,15 @@ tarife:
       - https://techkrams.de/lidl-macht-e-auto-laden-im-juni-deutlich-guenstiger/
 
   - id: elli-free
-    name: Volkswagen Charging / Elli (kostenloser Tarif, „Drive Free“)
+    name: Volkswagen We Charge Basic (Elli)
     grundgebuehr_monat: 0
     netze:
       - netz: roaming
         preise: { ac: 0.60, dc: 0.81, hpc: 0.81 }
-        vertrauen: niedrig        # Tarifnamen/-preise bei Elli widersprüchlich → in der App prüfen
+        vertrauen: niedrig        # Basic-Preise veröffentlicht VW nur in der App („je nach AC/DC-Ladestation“) → Werte aus der App übernehmen
     blockiergebuehr: unbekannt
     quellen:
-      - https://www.elli.eco/en/tariffs
-      - https://www.elli.eco/en/mobility/public-charging
+      - https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/
 
 # Zuordnung Betreiber (wie in Ladesäulen-Daten benannt) → Netz-ID.
 # Wird erweitert, sobald die Ladesäulen-Daten importiert sind.
@@ -110,6 +109,7 @@ betreiber_mapping:
   enbw:       ["EnBW mobility+"]
   aral-pulse: ["Aral Pulse"]          # Register: Betreiber "BP Europa SE", Anzeigename "Aral Pulse"
   lidl:       ["Lidl Dienstleistung"]
+  ionity:     ["IONITY"]               # für Abo-Vergleich (We Charge Go/Plus); ohne eigenen Eintrag gilt dort Roaming
 
 # Betreiber, an denen „roaming“-Preise NICHT gelten (kein Roaming mit deinen Karten).
 kein_roaming: ["Tesla"]
@@ -119,3 +119,5 @@ abo_kandidaten:
   - { id: aral-pulse-extra, grundgebuehr_monat: 2.99, netz: aral-pulse, preise: { ac: 0.41, dc: 0.46, hpc: 0.54 } }
   - { id: enbw-m,           grundgebuehr_monat: 5.99, netz: enbw,      preise: { ac: 0.46, dc: 0.46, hpc: 0.46 }, vertrauen: mittel, quellen: [https://ladechef.de/tarife/enbw/] }
   - { id: enbw-l,           grundgebuehr_monat: 11.99, netz: enbw,     preise: { ac: 0.39, dc: 0.39, hpc: 0.39 }, vertrauen: mittel }
+  - { id: wecharge-go,      grundgebuehr_monat: 5.99, netz: ionity,    preise: { ac: 0.53, dc: 0.53, hpc: 0.53 }, vertrauen: mittel, quellen: [https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/] }
+  - { id: wecharge-plus,    grundgebuehr_monat: 11.99, netz: ionity,   preise: { ac: 0.42, dc: 0.42, hpc: 0.42 }, vertrauen: mittel, quellen: [https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/] }
