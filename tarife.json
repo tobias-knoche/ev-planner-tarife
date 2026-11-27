@@ -21,7 +21,7 @@
       "dc": 0.62,
       "hpc": 0.62
      },
-     "vertrauen": "mittel"
+     "vertrauen": "hoch"
     }
    ],
    "blockiergebuehr": {
@@ -192,6 +192,20 @@
    }
   },
   {
+   "id": "enbw-m",
+   "grundgebuehr_monat": 5.99,
+   "netz": "enbw",
+   "preise": {
+    "ac": 0.46,
+    "dc": 0.46,
+    "hpc": 0.46
+   },
+   "vertrauen": "mittel",
+   "quellen": [
+    "https://ladechef.de/tarife/enbw/"
+   ]
+  },
+  {
    "id": "enbw-l",
    "grundgebuehr_monat": 11.99,
    "netz": "enbw",
@@ -203,5 +217,5 @@
    "vertrauen": "mittel"
   }
  ],
- "stand": "2026-11-26"
+ "stand": "2026-11-27"
 }

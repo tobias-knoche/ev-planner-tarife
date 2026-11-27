@@ -12,7 +12,7 @@
 #   mittel  = nur Vergleichsportale, plausibel
 #   niedrig = widersprüchlich/unklar → in der App prüfen und hier korrigieren
 #
-# Stand der Recherche: 2026-11-26. Vor wichtigen Fahrten in der jeweiligen App gegenprüfen.
+# Stand der Recherche: 2026-11-27. Vor wichtigen Fahrten in der jeweiligen App gegenprüfen.
 
 tarife:
 
@@ -25,7 +25,7 @@ tarife:
         vertrauen: hoch
       - netz: roaming
         preise: { ac: 0.62, dc: 0.62, hpc: 0.62 }
-        vertrauen: mittel
+        vertrauen: hoch           # ladechef + chargesurfer (23.11.2026) stimmen überein
     blockiergebuehr: { ab_minute: 240, pro_minute: 0.10, max: 24.00 }
     quellen:
       - https://ladechef.de/tarife/ewe-go/
@@ -117,4 +117,5 @@ kein_roaming: ["Tesla"]
 # Mögliche Abos für den späteren „Lohnt sich ein Abo?“-Vergleich (nicht abgeschlossen):
 abo_kandidaten:
   - { id: aral-pulse-extra, grundgebuehr_monat: 2.99, netz: aral-pulse, preise: { ac: 0.41, dc: 0.46, hpc: 0.54 } }
+  - { id: enbw-m,           grundgebuehr_monat: 5.99, netz: enbw,      preise: { ac: 0.46, dc: 0.46, hpc: 0.46 }, vertrauen: mittel, quellen: [https://ladechef.de/tarife/enbw/] }
   - { id: enbw-l,           grundgebuehr_monat: 11.99, netz: enbw,     preise: { ac: 0.39, dc: 0.39, hpc: 0.39 }, vertrauen: mittel }
