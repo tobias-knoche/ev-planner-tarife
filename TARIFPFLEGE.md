@@ -16,3 +16,10 @@ Auftrag für einen geplanten Claude-Lauf, einmal im Monat, in diesem Repo.
 5. `npm install && node konvertiere.mjs` ausführen. Das Skript prüft die Werte und erzeugt `tarife.json`. Bei Fehlern korrigieren.
 6. Committen und nach `main` pushen: `chore: Preisstand JJJJ-MM-TT – <was sich geändert hat>`.
 7. Kurze Zusammenfassung: welche Preise sich geändert haben und welche Werte unsicher bleiben.
+
+## Ladesäulen aktualisieren (im selben Lauf, vor der Tarifpflege)
+
+1. `node stationen.mjs` ausführen. Das Skript lädt das aktuelle Ladesäulenregister der Bundesnetzagentur und schreibt `stationen.json`, `stationen-ac.json` und `stationen-stand.json`.
+2. Bricht es ab (Netzwerk gesperrt, Seite umgebaut, zu wenige Standorte), nichts von Hand ändern, den Schritt überspringen und den Fehler in der Zusammenfassung nennen.
+3. Hat sich etwas geändert (`git status`), getrennt committen: `chore: Ladesäulen <Registerdatei> – DC <Anzahl>, AC <Anzahl>`.
+4. Die Dateien nie von Hand bearbeiten, nur über das Skript erzeugen.
