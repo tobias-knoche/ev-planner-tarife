@@ -93,9 +93,12 @@ tarife:
     name: Volkswagen We Charge Basic (Elli)
     grundgebuehr_monat: 0
     netze:
+      # Laut VW-App des Nutzers (2026-11-28): Preise „flexibel, abhängig von der Ladesäule“ – kein fester Preis.
+      # Daher bewusst vorsichtige Schätzwerte, AC knapp über EWE-Go-Roaming (0,62), damit Karten mit festem Preis
+      # bei Gleichstand gewinnen. Nicht durch Vergleichsportal-Werte ersetzen.
       - netz: roaming
-        preise: { ac: 0.60, dc: 0.81, hpc: 0.81 }
-        vertrauen: niedrig        # Basic-Preise veröffentlicht VW nur in der App („je nach AC/DC-Ladestation“) → Werte aus der App übernehmen
+        preise: { ac: 0.65, dc: 0.81, hpc: 0.81 }
+        vertrauen: niedrig
     blockiergebuehr: unbekannt
     quellen:
       - https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/
