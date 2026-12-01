@@ -12,7 +12,7 @@
 #   mittel  = nur Vergleichsportale, plausibel
 #   niedrig = widersprüchlich/unklar → in der App prüfen und hier korrigieren
 #
-# Stand der Recherche: 2026-11-27. Vor wichtigen Fahrten in der jeweiligen App gegenprüfen.
+# Stand der Recherche: 2026-12-01. Vor wichtigen Fahrten in der jeweiligen App gegenprüfen.
 
 tarife:
 
@@ -80,7 +80,7 @@ tarife:
     grundgebuehr_monat: 0
     netze:
       - netz: lidl
-        preise: { ac: 0.29, dc: 0.44, hpc: 0.44 }   # Regelpreis DC 0,44 (Aktion Juni 2026: 0,27)
+        preise: { ac: 0.29, dc: 0.44, hpc: 0.44 }   # Regelpreis DC 0,44 (Aktion Juni 2026: 0,27); Dez. 2026: Quellen nennen HPC 0,47, Lidl-Seite DC 0,48 → unklar, in App prüfen
         vertrauen: mittel
     # Nur an Lidl-Säulen, meist nur zu Ladenöffnungszeiten (kein Sonntag).
     blockiergebuehr: unbekannt
