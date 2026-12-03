@@ -157,6 +157,71 @@
    "quellen": [
     "https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/"
    ]
+  },
+  {
+   "id": "kaufland",
+   "name": "Kaufland (App bzw. ad hoc)",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "kaufland",
+     "preise": {
+      "ac": 0.29,
+      "dc": 0.44,
+      "hpc": 0.47
+     },
+     "vertrauen": "mittel"
+    }
+   ],
+   "blockiergebuehr": "unbekannt",
+   "hinweis": "nur_oeffnungszeiten",
+   "quellen": [
+    "https://www.t-online.de/mobilitaet/aktuelles/id_100592006/e-auto-laden-bei-lidl-und-kaufland-wird-guenstiger.html",
+    "https://www.drweb.de/ladetarife-e-autos/"
+   ]
+  },
+  {
+   "id": "aldi-sued",
+   "name": "Aldi Süd (ad hoc, ohne Anmeldung)",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "aldi-sued",
+     "preise": {
+      "ac": 0.29,
+      "dc": 0.44,
+      "hpc": 0.47
+     },
+     "vertrauen": "mittel"
+    }
+   ],
+   "blockiergebuehr": "unbekannt",
+   "quellen": [
+    "https://vision-mobility.de/news/aldi-sued-baut-e-infrastruktur-aus-40-ladehubs-und-drei-discounttarife-387925.html",
+    "https://www.drweb.de/ladetarife-e-autos/"
+   ]
+  },
+  {
+   "id": "vattenfall",
+   "name": "Vattenfall InCharge (ad hoc oder App)",
+   "grundgebuehr_monat": 0,
+   "netze": [
+    {
+     "netz": "vattenfall",
+     "preise": {
+      "ac": 0.47,
+      "dc": 0.49,
+      "hpc": 0.49
+     },
+     "vertrauen": "mittel"
+    }
+   ],
+   "blockiergebuehr": null,
+   "quellen": [
+    "https://www.electrive.net/2026/03/26/vattenfall-incharge-senkt-preise-am-schnelllader-auf-044-bis-049-euro-kwh/",
+    "https://www.elektroauto-news.net/news/vattenfall-schnellladen-44-cent-kwh-ad-hoc",
+    "https://einfacheauto.de/blog/e-auto-ladetarife-im-oktober-2026"
+   ]
   }
  ],
  "betreiber_mapping": {
@@ -174,6 +239,15 @@
   ],
   "lidl": [
    "Lidl Dienstleistung"
+  ],
+  "kaufland": [
+   "Kaufland Dienstleistung"
+  ],
+  "aldi-sued": [
+   "ALDI SÜD"
+  ],
+  "vattenfall": [
+   "Vattenfall"
   ],
   "ionity": [
    "IONITY"
@@ -247,5 +321,5 @@
    ]
   }
  ],
- "stand": "2026-12-01"
+ "stand": "2026-12-04"
 }

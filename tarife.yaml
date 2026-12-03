@@ -12,7 +12,7 @@
 #   mittel  = nur Vergleichsportale, plausibel
 #   niedrig = widersprüchlich/unklar → in der App prüfen und hier korrigieren
 #
-# Stand der Recherche: 2026-12-01. Vor wichtigen Fahrten in der jeweiligen App gegenprüfen.
+# Stand der Recherche: 2026-12-04. Vor wichtigen Fahrten in der jeweiligen App gegenprüfen.
 
 tarife:
 
@@ -103,6 +103,48 @@ tarife:
     quellen:
       - https://www.elektroautofahrer.net/we-charge-tarife-mit-vw-ladekarte/
 
+  # ---- Ohne Karte (ad hoc / App des Betreibers), nur an den eigenen Säulen ----
+
+  - id: kaufland
+    name: Kaufland (App bzw. ad hoc)
+    grundgebuehr_monat: 0
+    netze:
+      - netz: kaufland
+        preise: { ac: 0.29, dc: 0.44, hpc: 0.47 }   # DC ab 50 kW 0,44, ab 150 kW 0,47 (wie Lidl, Schwarz-Gruppe)
+        vertrauen: mittel
+    # Wie Lidl: nur zu Ladenöffnungszeiten; im Register fehlen sie fast immer → vorsichtige Standardzeiten.
+    blockiergebuehr: unbekannt
+    hinweis: nur_oeffnungszeiten
+    quellen:
+      - https://www.t-online.de/mobilitaet/aktuelles/id_100592006/e-auto-laden-bei-lidl-und-kaufland-wird-guenstiger.html
+      - https://www.drweb.de/ladetarife-e-autos/
+
+  - id: aldi-sued
+    name: Aldi Süd (ad hoc, ohne Anmeldung)
+    grundgebuehr_monat: 0
+    netze:
+      - netz: aldi-sued
+        preise: { ac: 0.29, dc: 0.44, hpc: 0.47 }   # DC 50 kW 0,44, Hypercharger ab 150 kW 0,47
+        vertrauen: mittel
+    # Öffnungszeiten stehen bei etwa der Hälfte der Standorte im Register (oft Mo–So 06–22) und werden dort berücksichtigt.
+    blockiergebuehr: unbekannt
+    quellen:
+      - https://vision-mobility.de/news/aldi-sued-baut-e-infrastruktur-aus-40-ladehubs-und-drei-discounttarife-387925.html
+      - https://www.drweb.de/ladetarife-e-autos/
+
+  - id: vattenfall
+    name: Vattenfall InCharge (ad hoc oder App)
+    grundgebuehr_monat: 0
+    netze:
+      - netz: vattenfall
+        preise: { ac: 0.47, dc: 0.49, hpc: 0.49 }   # DC/HPC je Standort 0,44 oder 0,49 seit 23.03.2026 → Obergrenze
+        vertrauen: mittel
+    blockiergebuehr: null                            # laut Vattenfall keine Blockiergebühr
+    quellen:
+      - https://www.electrive.net/2026/03/26/vattenfall-incharge-senkt-preise-am-schnelllader-auf-044-bis-049-euro-kwh/
+      - https://www.elektroauto-news.net/news/vattenfall-schnellladen-44-cent-kwh-ad-hoc
+      - https://einfacheauto.de/blog/e-auto-ladetarife-im-oktober-2026
+
 # Zuordnung Betreiber (wie in Ladesäulen-Daten benannt) → Netz-ID.
 # Wird erweitert, sobald die Ladesäulen-Daten importiert sind.
 # Abgleich: Teilstring (ohne Groß/Klein) in Betreiber oder Anzeigename des Ladesäulenregisters.
@@ -112,6 +154,9 @@ betreiber_mapping:
   enbw:       ["EnBW mobility+"]
   aral-pulse: ["Aral Pulse"]          # Register: Betreiber "BP Europa SE", Anzeigename "Aral Pulse"
   lidl:       ["Lidl Dienstleistung"]
+  kaufland:   ["Kaufland Dienstleistung"]
+  aldi-sued:  ["ALDI SÜD"]             # nicht ALDI Nord (eigene Preise)
+  vattenfall: ["Vattenfall"]           # Register: "Vattenfall Smarter Living GmbH"
   ionity:     ["IONITY"]               # für Abo-Vergleich (We Charge Go/Plus); ohne eigenen Eintrag gilt dort Roaming
 
 # Betreiber, an denen „roaming“-Preise NICHT gelten (kein Roaming mit deinen Karten).
